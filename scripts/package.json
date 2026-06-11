@@ -1,0 +1,15 @@
+{
+  "name": "educlass-notif-scripts",
+  "version": "1.0.0",
+  "description": "Script notifikasi deadline EduClass — dijalankan oleh GitHub Actions",
+  "main": "sendDeadlineNotif.js",
+  "scripts": {
+    "start": "node sendDeadlineNotif.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
